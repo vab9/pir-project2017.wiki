@@ -13,4 +13,3 @@ Probably backpropagation with gradient descent.
 # Other tasks that need some attention
 * Send link of Repos to Lukas (the other one)
 * Maybe post Project Layout somewhere here
-* Maybe one article about our workflow or something
