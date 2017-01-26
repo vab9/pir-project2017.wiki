@@ -16,6 +16,6 @@ Each issue should have a Priority- and a sub-project label assigned.
 * `P-Low` are Nice-To-Have improvements that do not need any urgent solving. Stuff that can be done if you're bored on your weekend or if we still have time towards the end of the project.
 
 ### Sub-project labels
-`I/O` is self-explaining. Everything that interacts with the world.
-`NN-Structures` are data structures like the way we store our neurons, the net itself and the training data once it's been parsed.
-`NN-Learning` concerns the way we let the net actual learn.
+* `I/O` is self-explaining. Everything that interacts with the world.
+* `NN-Structures` are data structures like the way we store our neurons, the net itself and the training data once it's been parsed.
+* `NN-Learning` concerns the way we let the net actual learn.
