@@ -11,11 +11,7 @@ Structures to hold the input data, and weights and biases of the NN. Not sure wh
 Probably backpropagation with gradient descent.
 
 # Other tasks that need some attention
-* Send link of Repos to Lukas (the other one)
 * Maybe post Project Layout somewhere here
 
 # Installation
-##Using blas_sys
-* Install gfortran and build essential
-* use extern crates(blas_sys and libc)
-* link to working [blas example](https://github.com/toschneider/blast)
+Since we are using blas you will need to install gfortran and build essential to compile the c code.
