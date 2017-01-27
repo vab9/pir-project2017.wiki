@@ -18,3 +18,4 @@ Probably backpropagation with gradient descent.
 ##Using blas_sys
 * Install gfortran and build essential
 * use extern crates(blas_sys and libc)
+* link to working [blas example](https://github.com/toschneider/blast)
